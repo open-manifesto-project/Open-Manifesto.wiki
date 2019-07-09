@@ -6,14 +6,14 @@ El proceso de estandarización de los programas electorales a la versión OM 1.0
 ### 1. Recolección de los programas electorales.
 * Identificar los partidos políticos y coaliciones que hayan obtenido representación. En el caso de las coaliciones, identificar los partidos políticos que las conforman.
 * Elaborar un listado con los datos descriptivos de los programas electorales de los partidos identificados. El listado ha de contener los siguientes campos: 
-  - political_party: Nombre del partido político.
-  - title: Título del programa electoral.
-  - publication_date: Fecha de publicación del programa electoral.
-  - election_date: Fecha de las elecciones.
-  - type_of_elections: Tipo de elecciones (Generales/Autonómicas/Municipales/Europeas)
-  - geographical_area: Área geográfica (nombre del país, comunidad autónoma o municipio)
-  - pages: Número de páginas del programa.
-  - num_proposals: Número de propuestas del programa.
+  - *political_party*: Nombre del partido político.
+  - *title*: Título del programa electoral.
+  - *publication_date*: Fecha de publicación del programa electoral.
+  - *election_date*: Fecha de las elecciones.
+  - *type_of_elections*: Tipo de elecciones (Generales/Autonómicas/Municipales/Europeas)
+  - *geographical_area*: Área geográfica (nombre del país, comunidad autónoma o municipio)
+  - *pages*: Número de páginas del programa.
+  - *num_proposals*: Número de propuestas del programa.
 
 * Descargar los programas electorales en el formato publicado por los partidos políticos. 
 
@@ -48,19 +48,19 @@ c. Crear una hoja de cálculo para cada uno de los programas electorales con dos
     *Figura 1. Ejemplo de hoja con datos descriptivos.*
 
   - Hoja 2: Propuestas. Contiene los siguientes campos:
-    - id: Identificador numérico de la propuesta (incremental desde  
-    - body: Texto de la propuesta.
-    - topics: categorías temáticas abordadas en la propuesta.
-    - tags: Subtemas o palabras clave abordados en la propuesta.
-    - priority: Prioridad de la propuesta asignada por el partido (baja, media, alta o NA)
-    - budget: Presupuesto para el desarrollo de la propuesta.
-    - non_negotiable: Si la propuesta es negociable “línea roja” (verdadero, falso o NA)
-    - agents: Lista de agentes incluidos o mencionados en la propuesta.
+    - *id*: Identificador numérico de la propuesta (incremental desde  
+    - *body*: Texto de la propuesta.
+    - *topics*: categorías temáticas abordadas en la propuesta.
+    - *tags*: Subtemas o palabras clave abordados en la propuesta.
+    - *priority*: Prioridad de la propuesta asignada por el partido (baja, media, alta o NA)
+    - *budget*: Presupuesto para el desarrollo de la propuesta.
+    - *non_negotiable*: Si la propuesta es negociable “línea roja” (verdadero, falso o NA)
+    - *agents*: Lista de agentes incluidos o mencionados en la propuesta.
 
     ![Ejemplo propuestas](https://omp.webs.upv.es/wp-content/uploads/2019/07/2019-07-09-PSOE-generales-2019_propuestas.png)
     *Figura 2. Ejemplo de hoja con propuestas.*
 
 d. Codificación de los programas electorales.
-  - Para cada una de las propuestas electorales asignar en el campo **topic** de la hoja de calculo creada las categorías temáticas abordadas.
-  - Ejecutar el proceso XXXXXX para completar de manera automática el campo **tags**.
+  - Para cada una de las propuestas electorales asignar en el campo *topic* de la hoja de calculo creada las categorías temáticas abordadas.
+  - Ejecutar el proceso XXXXXX para completar de manera automática el campo *tags*.
      
