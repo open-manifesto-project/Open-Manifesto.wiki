@@ -45,6 +45,7 @@ c. Crear una hoja de cálculo para cada uno de los programas electorales con dos
   - Hoja 1: Programa. Incluye los datos descriptivos del programa electoral.
 
     ![Ejemplo datos descriptivos](https://omp.webs.upv.es/wp-content/uploads/2019/07/Screenshot_2019-07-09-PSOE-generales-2019_datos_descriptivos.png)
+    *Figura 1. Ejemplo de hoja con datos descriptivos.*
 
   - Hoja 2: Propuestas. Contiene los siguientes campos:
     - id: Identificador numérico de la propuesta (incremental desde  
@@ -57,7 +58,7 @@ c. Crear una hoja de cálculo para cada uno de los programas electorales con dos
     - agents: Lista de agentes incluidos o mencionados en la propuesta.
 
     ![Ejemplo propuestas](https://omp.webs.upv.es/wp-content/uploads/2019/07/Screenshot_2019-07-09-PSOE-generales-2019_propuestas.png)
-    *Figura 2*
+    *Figura 2. Ejemplo de hoja con propuestas.*
 
 d. Codificación de los programas electorales.
   - Para cada una de las propuestas electorales asignar en la hoja de calculo creada las categorías temáticas abordadas.
