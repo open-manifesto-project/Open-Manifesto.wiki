@@ -5,9 +5,7 @@ El proceso de estandarización de los programas electorales a la versión OM 1.0
 
 ### 1. Recolección de los programas electorales.
 * Identificar los partidos políticos y coaliciones que hayan obtenido representación. En el caso de las coaliciones, identificar los partidos políticos que las conforman.
-* Elaborar un listado con los datos descriptivos de los programas electorales de los partidos identificados. 
-  
-  El listado ha de contener los siguientes campos: 
+* Elaborar un listado con los datos descriptivos de los programas electorales de los partidos identificados. El listado ha de contener los siguientes campos: 
   - politicalParty: Nombre del partido político.
   - title: Título del programa electoral.
   - publication_date: Fecha de publicación del programa electoral.
