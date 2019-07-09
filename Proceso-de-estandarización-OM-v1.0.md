@@ -46,7 +46,7 @@ c. Crear una hoja de cálculo con los siguientes campos:
   - id: Identificador numérico de la propuesta (incremental desde  
   - body: Texto de la propuesta.
   - topics: categorías temáticas abordadas en la propuesta.
-  - entities: Subtemas o palabras clave abordados en la propuesta.
+  - tags: Subtemas o palabras clave abordados en la propuesta.
   - priority: Prioridad de la propuesta asignada por el partido (baja, media, alta o NA)
   - budget: Presupuesto para el desarrollo de la propuesta.
   - non_negotiable: Si la propuesta es negociable “línea roja” (verdadero, falso o NA)
