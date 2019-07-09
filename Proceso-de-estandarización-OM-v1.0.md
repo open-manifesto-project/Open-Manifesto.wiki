@@ -40,7 +40,7 @@ El proceso de estandarización de los programas electorales a la versión OM 1.0
   | Seguridad                    | Sociedad y bienestar | Transporte     | Turismo                |
   | Urbanismo e infraestructuras | Vivienda             |                |                        |
 
-c. Crear una hoja de cálculo con los siguientes campos:
+c. Crear una hoja de cálculo para cada uno de los programas electorales con los siguientes campos:
   - id: Identificador numérico de la propuesta (incremental desde  
   - body: Texto de la propuesta.
   - topics: categorías temáticas abordadas en la propuesta.
