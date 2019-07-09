@@ -61,6 +61,6 @@ c. Crear una hoja de cálculo para cada uno de los programas electorales con dos
     *Figura 2. Ejemplo de hoja con propuestas.*
 
 d. Codificación de los programas electorales.
-  - Para cada una de las propuestas electorales asignar en la hoja de calculo creada las categorías temáticas abordadas.
-  - Ejecutar el proceso XXXXXX para completar de manera automática el campo tags.
+  - Para cada una de las propuestas electorales asignar en el campo **topic** de la hoja de calculo creada las categorías temáticas abordadas.
+  - Ejecutar el proceso XXXXXX para completar de manera automática el campo **tags**.
      
