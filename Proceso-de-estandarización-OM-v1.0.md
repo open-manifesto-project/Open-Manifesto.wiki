@@ -44,7 +44,7 @@ El proceso de estandarización de los programas electorales a la versión OM 1.0
 c. Crear una hoja de cálculo para cada uno de los programas electorales con dos hojas:
   - Hoja 1: Programa. Incluye los datos descriptivos del programa electoral.
 
-    ![Ejemplo datos descriptivos](https://omp.webs.upv.es/wp-content/uploads/2019/07/Screenshot_2019-07-09-PSOE-generales-2019_datos_descriptivos.png)
+    ![Ejemplo datos descriptivos](https://omp.webs.upv.es/wp-content/uploads/2019/07/2019-07-09-PSOE-generales-2019_datos_descriptivos.png)
     *Figura 1. Ejemplo de hoja con datos descriptivos.*
 
   - Hoja 2: Propuestas. Contiene los siguientes campos:
@@ -57,7 +57,7 @@ c. Crear una hoja de cálculo para cada uno de los programas electorales con dos
     - non_negotiable: Si la propuesta es negociable “línea roja” (verdadero, falso o NA)
     - agents: Lista de agentes incluidos o mencionados en la propuesta.
 
-    ![Ejemplo propuestas](https://omp.webs.upv.es/wp-content/uploads/2019/07/Screenshot_2019-07-09-PSOE-generales-2019_propuestas.png)
+    ![Ejemplo propuestas](https://omp.webs.upv.es/wp-content/uploads/2019/07/2019-07-09-PSOE-generales-2019_propuestas.png)
     *Figura 2. Ejemplo de hoja con propuestas.*
 
 d. Codificación de los programas electorales.
